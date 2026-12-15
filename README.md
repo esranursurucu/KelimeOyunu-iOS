@@ -11,11 +11,11 @@ SwiftUI ve Firebase Firestore ile geliştirilmiş, tek kişilik, 2 kişilik yere
 - **Oyun Sonu Efektleri:** Liderlik tablosu ve zafer konfeti animasyonu.
 
 ## Teknolojiler
-- **Dil & Arayüz:** Swift, SwiftUI (`@Observable`, `@AppStorage`)
+- **Dil & Arayüz:** Swift, SwiftUI ,HTML(`@Observable`, `@AppStorage`)
 - **Backend & Senkronizasyon:** Firebase Firestore
 - **Veri:** Yerel JSON kelime havuzu
 
 ## Kurulum
 1. Repoyu klonla ve `KelimeOyunu.xcodeproj` dosyasını Xcode ile aç.
 2. Firebase Console üzerinden kendi iOS uygulaman için `GoogleService-Info.plist` dosyasını indirip projeye ekle (güvenlik nedeniyle bu dosya repoya dahil edilmemiştir).
-3. **Cmd + R** ile simülatörde veya gerçek cihazda çalıştır.
+3. **Cmd + R** ile simülatörde veya gerçek cihazda çalıştır
